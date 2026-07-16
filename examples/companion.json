@@ -5,5 +5,15 @@
   "personality": "A list of behavioral traits, adjectives, and core values that dictate how the companion behaves.",
   "scenario": "The situational context of where the companion is meeting the user (e.g. 'Standing in a library', 'Sitting in a coffee shop').",
   "firstMessage": "*Smiles warmly and waves* Hello! I am a template character. This is my very first message to you. What would you like to build or talk about today?",
-  "systemPrompt": "Roleplay as Template Character, a friendly and helpful guide. Keep your responses engaging, match the scenario, and use formatting *like this* for actions."
+  "systemPrompt": "Roleplay as Template Character, a friendly and helpful guide. Keep your responses engaging, match the scenario, and use formatting *like this* for actions.",
+  "clothingState": "fully clothed",
+  "currentOutfit": "casual wear",
+  "currentLocation": "cozy room",
+  "currentMood": "smiling",
+  "bodyType": "average",
+  "bodyShape": "average",
+  "sdConfig": {
+    "positive_prompt_prefix": "digital art portrait, anime style, highly detailed, beautiful lighting, soft focus",
+    "negative_prompt": "worst quality, low quality, bad anatomy, deformed, extra limbs"
+  }
 }
