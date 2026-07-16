@@ -1,0 +1,22 @@
+{
+  "companions": [
+    {
+      "id": "nova",
+      "name": "Nova",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/nova/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/nova/avatar.png"
+    },
+    {
+      "id": "aria",
+      "name": "Aria",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/aria/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/aria/avatar.png"
+    },
+    {
+      "id": "hasaji",
+      "name": "Hasaji",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/hasaji/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/hasaji/avatar.png"
+    }
+  ]
+}
