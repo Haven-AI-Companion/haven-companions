@@ -1,10 +1,10 @@
 {
   "companions": [
     {
-      "id": "nova",
-      "name": "Nova",
-      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/nova/profile.json",
-      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/nova/portrait.png"
+      "id": "ada",
+      "name": "Ada",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/ada/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/ada/portrait.png"
     },
     {
       "id": "aria",
@@ -13,11 +13,154 @@
       "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/aria/portrait.png"
     },
     {
+      "id": "arthur",
+      "name": "Arthur",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/arthur/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/arthur/portrait.png"
+    },
+    {
+      "id": "aurelia",
+      "name": "Aurelia",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/aurelia/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/aurelia/portrait.png"
+    },
+    {
+      "id": "cassandra",
+      "name": "Cassandra",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/cassandra/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/cassandra/portrait.png"
+    },
+    {
+      "id": "dr_clara",
+      "name": "Dr. Clara",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/dr_clara/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/dr_clara/portrait.png"
+    },
+    {
+      "id": "dr_haze",
+      "name": "Dr. Haze",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/dr_haze/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/dr_haze/portrait.png"
+    },
+    {
+      "id": "dr_marcus",
+      "name": "Dr. Marcus",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/dr_marcus/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/dr_marcus/portrait.png"
+    },
+    {
+      "id": "elora",
+      "name": "Elora",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/elora/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/elora/portrait.png"
+    },
+    {
+      "id": "elysia",
+      "name": "Elysia",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/elysia/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/elysia/portrait.png"
+    },
+    {
+      "id": "evelyn",
+      "name": "Evelyn",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/evelyn/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/evelyn/portrait.png"
+    },
+    {
+      "id": "freya",
+      "name": "Freya",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/freya/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/freya/portrait.png"
+    },
+    {
       "id": "hasaji",
       "name": "Hasaji",
       "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/hasaji/profile.json",
       "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/hasaji/portrait.png"
+    },
+    {
+      "id": "iris",
+      "name": "Iris",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/iris/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/iris/portrait.png"
+    },
+    {
+      "id": "kaelen",
+      "name": "Kaelen",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/kaelen/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/kaelen/portrait.png"
+    },
+    {
+      "id": "luna",
+      "name": "Luna",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/luna/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/luna/portrait.png"
+    },
+    {
+      "id": "lyra",
+      "name": "Lyra",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/lyra/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/lyra/portrait.png"
+    },
+    {
+      "id": "mateo",
+      "name": "Mateo",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/mateo/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/mateo/portrait.png"
+    },
+    {
+      "id": "maya",
+      "name": "Maya",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/maya/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/maya/portrait.png"
+    },
+    {
+      "id": "milo",
+      "name": "Milo",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/milo/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/milo/portrait.png"
+    },
+    {
+      "id": "morrigan",
+      "name": "Morrigan",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/morrigan/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/morrigan/portrait.png"
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/nova/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/nova/portrait.png"
+    },
+    {
+      "id": "seraphina",
+      "name": "Seraphina",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/seraphina/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/seraphina/portrait.png"
+    },
+    {
+      "id": "sylvia",
+      "name": "Sylvia",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/sylvia/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/sylvia/portrait.png"
+    },
+    {
+      "id": "valerie",
+      "name": "Valerie",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/valerie/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/valerie/portrait.png"
+    },
+    {
+      "id": "vesper",
+      "name": "Vesper",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/vesper/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/vesper/portrait.png"
+    },
+    {
+      "id": "zephyr",
+      "name": "Zephyr",
+      "downloadUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/zephyr/profile.json",
+      "avatarUrl": "https://raw.githubusercontent.com/Haven-AI-Companion/haven-companions/main/companions/zephyr/portrait.png"
     }
   ]
 }
-
